@@ -1,0 +1,47 @@
+<script>
+let person = {
+    name: "Yan Phayu",
+    dob: "13-8-2007",
+    city: "Phnom Penh",
+
+    phones: {
+        metfone: "0123456789",
+        smart: "0987654321",
+    },
+
+    greeting: function () {
+        console.log(`Welcome ${this.name}`);
+    },
+};
+console.log(person);
+
+console.log(`person.name = ${person.name}`);
+console.log(`person.dob = ${person.dob}`);
+console.log(`person.city = ${person.city}`);
+
+console.log(`person['name'] = ${person["name"]}`);
+console.log(`person['dob'] = ${person["dob"]}`);
+console.log(`person['city'] = ${person["city"]}`);
+
+person.greeting();
+
+console.log(Object.keys(person));
+console.log(Object.values(person));
+console.log(Object.entries(person));
+
+for (let key in person) {
+    console.log(`${key} : ${person[key]}`);
+}
+
+for (let key in person) {
+    if (typeof person[key] === "object" && person[key] !== null) {
+        for (let subKey in person[key]) {
+            console.log(`${subKey} : ${person[key][subKey]}`);
+        }
+    } else if (typeof person[key] !== "function") {
+        console.log(`${key} : ${person[key]}`);
+    } else {
+        person[key]();
+    }
+}
+</script>

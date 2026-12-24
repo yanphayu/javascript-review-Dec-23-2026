@@ -1,0 +1,36 @@
+<script>
+//---------------
+for(let i = 0;i < 3;i++){
+    console.log(`i = ${i}`)
+}
+
+//---------------
+let j = 0;
+while(j < 3){
+    console.log(`j = ${j}`);
+    j++;
+}
+
+//---------------
+let k = 0;
+do{
+    console.log(`k = ${k}`);
+    k++;
+}while(k < 3);
+
+//---------------
+let arr = [10,20,30];
+for(value of arr){
+    console.log(`arr = ${value}`);
+}
+
+//---------------
+arr = {
+    "id" : 101,
+    "name" : "Yan Phayu",
+    "dob" : "13-8-2007"
+}
+for(key in arr){
+    console.log(`${key} : ${arr[key]}`);
+}
+</script>
