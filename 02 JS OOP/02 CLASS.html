@@ -1,0 +1,22 @@
+<script>
+class Person{
+    name = "Yan Phayu";
+    age = 19;
+
+    greeting(){
+        console.log(`Welcome to OOP ${this.name}`);
+    }
+}
+
+const p1 = new Person();
+console.log(`Your name is ${p1.name}.`);
+console.log(`You are ${p1['age']} years old.`);
+p1.greeting();
+
+const p2 = new Person();
+p2.name = "Vanneng";
+p2.age = 18;
+console.log(`Your name is ${p2.name}.`);
+console.log(`You are ${p2['age']} years old.`);
+p2.greeting();
+</script>

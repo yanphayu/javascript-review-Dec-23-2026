@@ -1,0 +1,22 @@
+<script>
+class Moto {
+    constructor(brand = "unkown", year = "yyyy") {
+        this.brand = brand;
+        this.year = year;
+    }
+    start() {
+        console.log(`${this.brand} is starting.`);
+    }
+    stop() {
+        console.log(`${this.brand} is stoping.`);
+    }
+}
+
+const m1 = new Moto("Honda",2026);
+
+console.log(`Your moto brand is ${m1.brand}`);
+console.log(`It's was born in ${m1.year}`);
+
+m1.start();
+m1.stop();
+</script>

@@ -1,0 +1,32 @@
+<script>
+class ATM{
+    // # is private in javascript lol
+    #balance = 0;
+
+    deposit(balance){
+        if(balance < 0){
+            this.#balance = 0;
+        }
+        else{
+            this.#balance += balance;
+        }
+    }   
+
+    constructor(balance){
+        this.deposit(balance);
+    }
+
+    showBalance(){
+        return this.#balance;
+    }
+}
+
+const aba = new ATM(100);
+
+console.log(`My balance now have ${aba.showBalance()}`)
+
+console.log(`And, I deposit 100 to my bank.`)
+aba.deposit(100);
+
+console.log(`My balance now have ${aba.showBalance()}`)
+</script>

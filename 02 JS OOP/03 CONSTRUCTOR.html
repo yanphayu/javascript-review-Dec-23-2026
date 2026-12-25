@@ -1,0 +1,16 @@
+<script>
+class Person{
+    constructor(name = "unkown",age = 0){
+        this.name = name;
+        this.age = age;
+    }
+}
+
+const p1 = new Person("Yan Phayu",19);
+console.log(`Your name is ${p1.name}.`);
+console.log(`You are ${p1['age']} years old.`);
+
+const p2 = new Person();
+console.log(`Your name is ${p2.name}.`);
+console.log(`You are ${p2['age']} years old.`);
+</script>
