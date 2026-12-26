@@ -1,0 +1,18 @@
+<script>
+    const fruits = ["apple","coconut","banana"];
+    const [first,second,third] = fruits;
+    console.log(first,second,third)
+
+    const animals = ["tiger"];
+    const [st,nd = "lion"] = animals;
+    console.log(st,nd)
+
+    const person = {name: "Yan Phayu",age: 18};
+    const {name,age} = person;
+    console.log(name,age)
+
+    const car = {color: "red"};
+    const {color: car_color,car_year = 20} = car;
+    console.log(car_color,car_year)
+
+</script>

@@ -1,0 +1,14 @@
+<script>
+    function sum(...nums){
+        return nums.reduce((total,num) => total + num,0)
+    }
+    console.log(sum(10,20,30,40,50))
+
+    function print({...person}){
+        console.log(person);
+    }
+    print({
+        name: "Yan Phayu",
+        age: 19
+    });
+</script>

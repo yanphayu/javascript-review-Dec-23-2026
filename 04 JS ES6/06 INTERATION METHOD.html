@@ -1,0 +1,36 @@
+<script>
+const nums = [1,2,3,4,5,6,7,8,9,10];
+let result = ``;
+
+nums.forEach((num)=>{result += num + ` `});
+console.log(result);
+
+result = nums.filter((num) => num % 2 == 0);
+console.log(result)
+
+result = nums.find((num)=>num % 2 == 0);
+console.log(result)
+
+result = nums.findIndex((num)=>num % 2 != 0);
+console.log(result)
+
+result = nums.map((num)=>num * 10);
+console.log(result)
+
+result = nums.some((num)=>num % 2 == 0);
+console.log(result)
+
+result = nums.every(num => num > 0);
+console.log(result)
+
+result = nums.reduce((total,num) => total + num,0);
+console.log(result)
+
+const products = [
+    { name: "iPhone", price: 1000, quantity: 2 },
+    { name: "AirPods", price: 200, quantity: 1 },
+    { name: "Mouse", price: 50, quantity: 3 }
+]
+result = products.reduce((total,product)=>total + product.quantity * product.price,0)
+console.log(result)
+</script>
