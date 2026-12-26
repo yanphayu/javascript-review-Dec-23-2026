@@ -1,0 +1,19 @@
+<button onclick="alert('onclick')">Click</button>
+<button onmouseover="alert('onmouseover')">Mouseover</button>
+<button onmousedown="alert('onmousedown')">Mousedown</button>
+<button onmouseleave="alert('onmouseleave')">Mouseleave</button>
+<button onkeydown="alert('onkeydown')">Keydown</button>
+<input type="text" oninput="alert(this.value)" />
+<input type="text" onpaste="alert(this.value)" />
+
+<form id="form">
+    <button>Submit</button>
+</form>
+
+<script>
+    const form = document.getElementById("form");
+
+    form.onsubmit = function (e) {
+        e.preventDefault();
+    };
+</script>

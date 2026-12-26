@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SELECY BY EVERYTHING</title>
+</head>
+<body>
+    <h1>Welcome</h1>
+    <p class="text">Text 1</p>
+    <p class="text">Text 2</p>
+    <div id="par">My name is Yan Phayu</div>
+    <ul>
+        <li>item 1</li>
+        <li>item 2</li>
+        <li>item 3</li>
+    </ul>
+
+    <script>
+        console.log(document.querySelector("h1").innerHTML);
+        console.log(document.querySelector(".text").innerHTML);
+        console.log(document.querySelector("#par").innerHTML);
+        console.log(document.querySelector("ul").innerHTML);
+        console.log(document.querySelector("ul li").innerHTML);
+
+        console.log(document.querySelectorAll("h1"));
+        console.log(document.querySelectorAll(".text"));
+        console.log(document.querySelectorAll("#par"));
+        console.log(document.querySelectorAll("ul"));
+        console.log(document.querySelectorAll("ul li"));
+
+        console.log(document.querySelectorAll("h1").length);
+        console.log(document.querySelectorAll(".text").length);
+        console.log(document.querySelectorAll("#par").length);
+        console.log(document.querySelectorAll("ul").length);
+        console.log(document.querySelectorAll("ul li").length);
+    </script>
+</body>
+</html>

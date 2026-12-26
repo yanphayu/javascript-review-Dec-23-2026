@@ -1,0 +1,13 @@
+<ul style="cursor: pointer;" id="animals">
+    <li>Dog</li>
+    <li>Cat</li>
+    <li>Tiger</li>
+</ul>
+
+<script>
+    const animals = document.getElementById('animals');
+
+    animals.addEventListener('click',function(e){
+        console.log(e.target.textContent)
+    })
+</script>

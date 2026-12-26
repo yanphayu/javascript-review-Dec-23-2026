@@ -1,0 +1,36 @@
+<form >
+    <input type="text" name="username">
+    <input type="radio" name="sex" value="male">
+    <input type="radio" name="sex" value="female">
+    <button type="submit">Submit</button>
+</form>
+
+<script>
+    const form = document.querySelector("form");
+    const input = document.querySelector("input[type='text']");
+    const radio = document.querySelectorAll("input[type='radio']");
+
+    form.addEventListener("submit",function(e){
+        e.preventDefault();
+
+        console.log(input.value);
+
+        radio.forEach(function(r){
+            if (r.checked){
+                console.log(r.value);
+            }
+        })
+
+        console.log(form.elements)
+        for(let e of form.elements){
+            console.log(e.type)
+        }
+
+        // form.reset()
+
+        const formData = new FormData(this);
+        console.log(formData);
+        console.log(formData.get("username"));
+        console.log(formData.get("sex"));
+    })
+</script>

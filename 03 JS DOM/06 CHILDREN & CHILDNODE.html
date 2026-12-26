@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Children & ChildNodes</title>
+</head>
+<body>
+    <ul>
+        <li>Apple</li>
+        <li>Coconut</li>
+        Mango
+        <!-- Orange -->
+    </ul>
+
+    <script>
+        console.log(document.querySelector("ul").children);
+        console.log(document.querySelector("ul").children.length);
+        console.log(document.querySelector("ul").children[0]);
+        console.log(document.querySelector("ul").children[1]);
+
+        console.log(document.querySelector("ul").childNodes)
+        console.log(document.querySelector("ul").childNodes.length)
+        document.querySelector("ul").childNodes.forEach(element => {
+            console.log(element.textContent)
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>STYLES MANIPULATION</title>
+        <style id="mystyle"></style>
+    </head>
+    <body>
+        <h1 id="title">STYLES MANIPULATION</h1>
+
+        <script>
+            const title = document.getElementById("title");
+
+            // inline style
+            title.style.color = "red";
+            title.style.textAlign = "center";
+            console.log(getComputedStyle(title).fontSize);
+
+            // setProperty()
+            title.style.setProperty("text-decoration", "underline");
+
+            // style. = "" | like reasignment
+            // title.style = "font-size: 1rem"
+
+            // style.cssText | like reasignment
+            // title.style.cssText = "font-size: 1rem";
+
+            document.getElementById("mystyle").sheet.insertRule(
+                `#title {
+                    color: blue !important;
+                }`,
+                0
+            )
+        </script>
+    </body>
+</html>

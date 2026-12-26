@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLASSLIST</title>
+    <style>
+        .red{
+            color: red;
+        }
+        .big{
+            font-size: 3rem;
+        }
+        .small{
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to classList</h1>
+
+    <script>
+        const h1 = document.querySelector("h1");
+
+        console.log(h1.classList)
+        console.log(h1.className)
+
+        h1.classList.add("red","small")
+        console.log(h1.classList)
+        console.log(h1.className)
+
+        h1.classList.toggle("big")
+        console.log(h1.classList)
+        console.log(h1.className)
+
+        console.log(h1.classList.contains("big"))
+
+        h1.classList.replace("big","small");
+        console.log(h1.classList)
+        console.log(h1.className)
+    </script>
+</body>
+</html>

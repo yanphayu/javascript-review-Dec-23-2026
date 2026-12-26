@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIBLING & PARENT</title>
+</head>
+<body>
+    <ul>
+        <li>Apple</li>
+        Mango
+        <li>Coconut</li>
+        Starfruit
+        <li>Orange</li>
+        <!-- Banana -->
+    </ul>
+
+    <script>
+        console.log(document.querySelector("li:nth-of-type(2)"));
+        console.log(document.querySelector("li:nth-of-type(2)").parentElement);
+        console.log(document.querySelector("li:nth-of-type(2)").parentNode);
+        console.log(document.querySelector("li:nth-of-type(2)").previousElementSibling);
+        console.log(document.querySelector("li:nth-of-type(2)").nextElementSibling);
+        console.log(document.querySelector("li:nth-of-type(2)").previousSibling);
+        console.log(document.querySelector("li:nth-of-type(2)").nextSibling);
+    </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<div id="parent">
+    <button id="btn">Click</button>
+</div>
+
+<script>
+    const parent = document.getElementById("parent")
+    const btn = document.getElementById("btn")
+
+    parent.addEventListener("click",(e)=>{
+        console.log(e.target) // element that we click
+        console.log(e.currentTarget) // element that have event
+    })
+
+    btn.addEventListener("click",(e)=>{
+        // help full becuase when btn clicked it not affect to parent
+        e.stopPropagation(); 
+
+        console.log(e.target) // element that we click
+        console.log(e.currentTarget) // element that have event
+    })
+</script>

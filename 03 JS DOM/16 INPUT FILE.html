@@ -1,0 +1,22 @@
+<input type="file" name="myFile" id="myFile" multiple>
+<img src="" alt="">
+
+<script>
+    const myFile = document.getElementById("myFile");
+    const img = document.querySelector("img");
+
+    
+    myFile.addEventListener("change",function(){
+        console.log(myFile.files)
+        
+        const url = URL.createObjectURL(myFile.files[0]);
+        img.setAttribute("src",url);
+        img.setAttribute("width","200");
+
+        for(let file of myFile.files){
+            for(let key in file){
+                console.log(key + ": " + file[key])
+            }
+        }
+    })
+</script>

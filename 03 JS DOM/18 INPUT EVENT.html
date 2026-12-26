@@ -1,0 +1,13 @@
+<textarea id="myInput"></textarea>
+<pre></pre>
+
+<script>
+    const myInput = document.getElementById("myInput");
+    const pre = document.querySelector("pre");
+
+    myInput.addEventListener("input",function(){
+        pre.innerText = myInput.value;
+        console.log(myInput.value)
+    })
+    
+</script>

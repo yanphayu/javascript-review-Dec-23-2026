@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+    </head>
+    <body>
+        <input type="text" />
+        <img width="200" />
+        <script>
+            const body = document.querySelector("body");
+            const input = document.querySelector("input");
+            const img = document.querySelector("img");
+
+            input.addEventListener("paste", function (e) {
+                e.stopPropagation();
+
+                console.log(e.clipboardData.getData("text"));
+            });
+
+            body.addEventListener("paste", function (e) {
+                for (const item of e.clipboardData.items) {
+                    if (item.type.startsWith("image/")) {
+                        const file = item.getAsFile();
+                        img.src = URL.createObjectURL(file);
+                        break;
+                    }
+                }
+            });
+        </script>
+    </body>
+</html>

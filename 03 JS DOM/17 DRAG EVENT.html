@@ -1,0 +1,60 @@
+<!-- 
+    - dragstart – ចាប់ផ្ដើមអូស Element
+    - drag – កំពុងអូស Element
+    - dragend – បញ្ចប់ការអូស
+    - dragenter – Element ចូលក្នុង Drop Zone
+    - dragover – Element កំពុងអូសលើ Drop Zone
+    - dragleave – Element ចេញពី Drop Zone
+    - drop – ទម្លាក់ Element 
+-->
+<img src="" id="box" draggable="true"></img>
+<div id="zone"></div>
+
+<script>
+    const box = document.getElementById("box");
+    const zone = document.getElementById("zone");
+    const body = document.querySelector("body");
+
+    function style(box, zone) {
+        (function (box, zone) {
+            box.style.width = "150px";
+            box.style.height = "150px";
+            box.style.background = "gold";
+            box.style.cursor = "grab";
+            box.style.objectFit = "cover";
+
+            zone.style.width = "500px";
+            zone.style.height = "500px";
+            zone.style.background = "lightgray";
+        })(box, zone);
+    }
+    style(box,zone);
+
+    zone.addEventListener("drop",function(e){
+        e.stopPropagation();
+        zone.append(box);
+    })
+
+    zone.addEventListener("dragover",function(e){
+        e.preventDefault();
+    })
+
+    body.addEventListener("dragover",function(e){
+        e.preventDefault();
+    })
+
+    body.addEventListener("drop",function(){
+        body.prepend(box);
+    })
+
+    box.addEventListener("dragover",function(e){
+        e.preventDefault();
+    })
+
+    box.addEventListener("drop",function(e){
+        e.preventDefault();
+        // console.log(e.dataTransfer.files[0])
+        const url = URL.createObjectURL(e.dataTransfer.files[0])
+        box.setAttribute("src",url);
+    })
+</script>

@@ -1,0 +1,40 @@
+<div style="height: 500vh;"></div>
+<span></span>
+<div id="btn"></div>
+
+<script>
+    const span = document.querySelector("span")
+    const btn = document.getElementById("btn")
+
+    span.style.position = "fixed"
+    span.style.top = "0";
+    span.style.left = "50%"
+
+    btn.style.width = "50px";
+    btn.style.height = "50px";
+    btn.style.background = "red";
+    btn.style.display = "none";
+    btn.style.position = "fixed";
+    btn.style.bottom = "10%";
+    btn.style.right = "10%";
+    btn.style.cursor = "pointer";
+
+    window.addEventListener("scroll",function(){
+        console.log(parseInt(window.scrollY));
+        span.innerText = parseInt(window.scrollY)
+
+        if(parseInt(window.scrollY) > 400){
+            btn.style.display = "block";
+        }
+        else{
+            btn.style.display = "none";
+        }
+    })
+
+    btn.addEventListener("click",function(){
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        })
+    })
+</script>

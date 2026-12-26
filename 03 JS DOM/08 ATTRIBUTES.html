@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATTRIBUTES MANIPULATION</title>
+</head>
+<body>
+    <h1 class="title">Welcome to Attributes Manipulation</h1>
+
+    <script>
+        const title = document.querySelector("h1");
+
+        console.log(title.getAttribute("class"));
+
+        title.setAttribute("class","text");
+        console.log(title.getAttribute("class"));
+
+        title.removeAttribute("class");
+        console.log(title.getAttribute("class"));
+
+        console.log(title.hasAttribute("class"));
+    </script>
+</body>
+</html>
