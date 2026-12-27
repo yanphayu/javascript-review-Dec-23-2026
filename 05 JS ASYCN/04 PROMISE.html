@@ -1,0 +1,19 @@
+<script>
+    const pm1 = new Promise((resolve,reject)=>{
+        resolve("success");
+    })
+
+    const pm2 = new Promise((resolve,reject)=>{
+        reject("failure");
+    })
+
+    const pm3 = new Promise((resolve,reject)=>{
+        setTimeout(()=>{
+            resolve("Data loading...");
+        },2000)
+    })
+
+    console.log(pm1)
+    console.log(pm2)
+    console.log(pm3)
+</script>

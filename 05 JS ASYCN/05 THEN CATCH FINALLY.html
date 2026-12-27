@@ -1,0 +1,21 @@
+<script>
+    const pm = new Promise((rs,rj)=>{
+        setTimeout(()=>{
+            rs("success");
+            // rj("failure");
+        },3000);
+    })
+
+    console.log("Loading...")
+
+    pm.then((rs)=>{
+        console.log("Done")
+        console.log(rs)
+    })
+    .catch((er)=>{
+        console.log(er);
+    })
+    .finally(()=>{
+        console.log("finished")
+    })
+</script>

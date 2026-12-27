@@ -1,0 +1,16 @@
+<script>
+    function greet(name,callback){
+        console.log(`This is callback function`);
+        callback(name);
+    }
+
+    function engine(name){
+        console.log("Hello",name);
+    }
+    greet("Sok Heng",engine);
+
+    greet("Yan Phayu",function(name){
+        console.log("Hi",name);
+    })
+
+</script>

@@ -1,0 +1,29 @@
+<script>
+    // fetch("https://jsonplaceholder.typicode.com/users")
+    // .then((rs)=>{
+    //     return rs.json();
+    // })
+    // .then((data)=>{
+    //     console.log(data);
+    // })
+    // .catch((er)=>{
+    //     console.log(er)
+    // })
+
+    (async function () {
+        try {
+            const rs = await fetch(
+                "https://jsonplaceholder.typicode.com/users",
+            );
+            const data = await rs.json();
+
+            for (let user of data) {
+                for (let [key, value] of Object.entries(user)) {
+                    console.log(`${key} : ${value}`);
+                }
+            }
+        } catch (error) {
+            console.log(error);
+        }
+    })();
+</script>

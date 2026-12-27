@@ -1,0 +1,23 @@
+<script>
+    async function getData() {
+        return new Promise((rs, rj) => {
+            setTimeout(()=>{
+                rs("Success");
+                // rj("Failure");
+            },3000)
+        });
+    }
+
+    async function main() {
+        try {
+            const data = await getData();
+            console.log(data);
+        } catch (error) {
+            console.log(error);
+        } finally {
+            console.log("Finished");
+        }
+    }
+
+    main();
+</script>

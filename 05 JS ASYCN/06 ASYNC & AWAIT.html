@@ -1,0 +1,22 @@
+<script>
+    async function greet() {
+        return "Good Night";
+    }
+
+    console.log(greet());
+
+    greet()
+        .then(function (rs) {
+            console.log(rs);
+        })
+        .catch((er) => {
+            console.log(er);
+        });
+
+    async function engine(){
+        const text = await greet();
+        console.log(text);
+    }
+
+    engine();
+</script>
